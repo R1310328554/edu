@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# 故事数据可提交种子，但忽略运行时缓存
+backend/app/data/stories/
+backend/app/data/index.json
+
+node_modules/
+frontend/dist/
+.DS_Store
+*.log
+.vscode/
+.idea/
